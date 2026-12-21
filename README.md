@@ -123,7 +123,7 @@ go test -bench=. -v ./parser_test.go
 
 ## License
 
-MIT
+[MITNC-1.0](./LICENSE)
 
 
 ## TODO
